@@ -1,7 +1,5 @@
-# Why Physics Might Be Peak ⚛️
+# Why Physics Might Be Peak 
 
-Basically, this project is about sharing some cool and fun facts about physics that I find interesting, and hopefully, you will too after checking out the website!
+I made this website to share why I think physics is genuinely amazing. It covers some interesting concepts in physics that I really enjoy learning about and exploring. I'm still new to web development, so this is a pretty basic project, but I had a lot of fun building it!
 
-It also introduces you to the fascinating world of quantum physics, explaining some of its mind-blowing concepts in a simple way. Whether you're already into physics or just curious about how the universe works, there's something here for you.
-
-So, explore the website and maybe you'll discover why physics is actually PEAK!
+I also wanted to explore some questions I've always been curious about, like the speed of light, how the universe works, and other fascinating physics concepts. Hopefully, you'll enjoy exploring it as much as I enjoyed making it!
